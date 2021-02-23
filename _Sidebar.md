@@ -1,0 +1,1 @@
+[Donate to support Link Library](https://ylefebvre.home.blog/wordpress-plugins/link-library/)
