@@ -1,4 +1,4 @@
 Welcome to the link-library wiki!
 
-- Basics
+- [Basics](https://github.com/ylefebvre/link-library/wiki/Basics)
 - Advanced Topics
