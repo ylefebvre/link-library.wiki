@@ -107,4 +107,4 @@ If you type keywords in the box and press the Search button, you will see the re
 ![Search Results](https://ylefebvre.github.io/wikiimages/searchresults.png)
 
 ## Inserting user-submission form
-<Coming soon>
+Coming soon
