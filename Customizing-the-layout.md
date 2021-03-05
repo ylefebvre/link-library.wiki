@@ -33,29 +33,29 @@ While the category selection section shows how to select one of more categories 
 
 With this in place, you need to choose the type technique to be used to switch between categories.
 
-=== AJAX Category Switching Method
-==== Activation
+### AJAX Category Switching Method
+#### Activation
 1. Under the Library Settings page, select the Common tab
 2. Check Only show one category at a time checkbox
 3. Select AJAX as Switching Method
 
-===== Description
+##### Description
 In this mode, clicking a category name in the list will refresh the list of links using AJAX. This means that only the list of links will refresh on the page, leaving everything else as is.
 
-====== Pros
+###### Pros
 - Fast refresh of links
 - Does not need to reload entire site. Especially good if there are a lot of components on page (ads, videos, etc…)
 
-====== Cons
+###### Cons
 - Navigating from one category to the next does not update the link in the address bar, making it impossible to send a link to a specific category
 
-=== HTML GET, HTML GET with slugs and HTML GET with category names Switching Methods
-==== Activation
+### HTML GET, HTML GET with slugs and HTML GET with category names Switching Methods
+#### Activation
 1. Under the Library Settings page, select the Common tab
 2. Check Only show one category at a time checkbox
 3. Select HTML GET, HTML GET using slugs or HTML GET using category names as Switching Method
 
-===== Description
+##### Description
 In this mode, clicking a category name will visit a new page, with the page URL containing the numeric ID of the category to be visited. This means that the entire site will get reloaded as a visitor navigates the various categories available. Depending on the switching method, links will look as follows:
 
 Options	Example URL
