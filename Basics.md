@@ -28,9 +28,9 @@ To create link categories:
 - Click on Add New Link Category to save the new item
 - The warning to create categories should disappear. If it does not go away immediately, click your browser’s refresh button.
 
-##Categories
+## Categories
 
-###Creating Links
+### Creating Links
 Once you have categories in place, you can use the Add New links under the Links section to start creating links.
 
 The only required fields for link creation are:
@@ -39,10 +39,10 @@ The only required fields for link creation are:
 - Web Address
 - Categories
 
-###Categories
+### Categories
 For the Categories field, WordPress allows you to assign one or more categories to a link, if you select multiple categories, the link you create will appear multiple times in your link display, under each of the categories that it is assigned.
 
-###Images
+### Images
 Images can be assigned using a number of techniques when creating links
 
 - Assigning image URL in Image Address field
@@ -57,7 +57,7 @@ Images can be assigned using a number of techniques when creating links
     - Can generate a thumbnail or capture the site favicon and store locally
     - Must have selected thumbnail generation service in General Settings
 
-###Example
+### Example
 In the following example, two links were created and each one was associated with one of the link categories that were available in the system.
 
 ![All Links](http://ylefebvre.github.io/wikiimages/alllinks.png)
