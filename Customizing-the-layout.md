@@ -1,2 +1,2 @@
-== Category selection
+## Category selection
 If you have created many links under multiple link categories, you might not want to display all of these categories on the same page on your site. Link Library provides a number of options to be able to select the categories to be displayed.
