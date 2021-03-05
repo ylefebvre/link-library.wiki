@@ -7,14 +7,14 @@ When activated, Link Library adds a number of elements to the WordPress administ
 - A Link Library menu section towards the bottom of the admin menu
 - An extra widget on the admin Dashboard
 
-##The Links Menu
+## The Links Menu
 The Links Menu is actually a legacy component of WordPress. Up to version 3.5, this menu was available on all installations of WordPress. After this version, the link management functionality of WordPress is now disabled by default, but its code remains in the tool’s code base.
 
 Link Library includes code that reactivates this functionality, allowing users to access the All Links, Add New link menu and Link Categories menu item.
 
 ![Links Menu](https://ylefebvre.github.io/wikiimages/linksmenu.png)
 
-##Creating Categories
+## Creating Categories
 To function properly, Link Library needs one of more link categories to be defined. Until this is done, it will display a message at the top of the admin section as a reminder that this must be done.
 
 ![No Link Categories](https://ylefebvre.github.io/wikiimages/nolinkcategories.png)
