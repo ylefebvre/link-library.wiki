@@ -7,34 +7,28 @@ The `[link-library]` and `[link-library-cats]` shortcodes have a number of param
 | Parameter	| Functionality	| Example|
 | ------------- |:-------------:| -----:|
 | categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"] [link-library-cats categorylistoverride="1,3,7"] |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-
+| excludecategoryoverride	      | Specifies the categories that should not be displayed by the shortcode, in the form of a comma-separated list of category IDs |   [link-library excludecategoryoverride="12,14"] [link-library-cats excludecategoryoverride="12,14"] |
 	
-
-excludecategoryoverride	Specifies the categories that should not be displayed by the shortcode, in the form of a comma-separated list of category IDs	[link-library excludecategoryoverride="12,14"]
-[link-library-cats excludecategoryoverride="12,14"]
-By using these parameters with the [link-library] and [link-library-cats] shortcode, you only need to define your library settings once for all aspects of presentation of your links, and then only select which categories appear in each place. Then, if any changes are needed, there is only one place where these changes need to be made.
+By using these parameters with the `[link-library]` and `[link-library-cats]` shortcode, you only need to define your library settings once for all aspects of presentation of your links, and then only select which categories appear in each place. Then, if any changes are needed, there is only one place where these changes need to be made.
 
 The category IDs for links are not displayed by default in the WordPress administration pages. To see them easily, install a plugin to display category ID, such as Reveal IDs
 
-Multiple libraries
+## Multiple libraries
 A second approach to displaying lists of varying categories on different pages or posts is to create multiple library, each configured to display one or more categories. This approach can work well when you have a few groups of links to be displayed on a few pages, but it does not easily scale.
 
 To use this approach, you must:
 
-Configure a first set of library settings to display your links as desired
-Go to the plugin General Options page and increase the Number of Libraries from the default value of 1, then Save Settings
-Go to the Library Settings page
-Select the Library that settings will be copied from in the Select Current Library Settings drop-down list at the top of the page
-Select a target library in the Copy From: drop-down list on the right-hand side
-Press the Copy! button to create a duplicate of the original settings
-Select the Categories to be displayed using the selection list in the Common tab in Library Settings
-Insert the [link-library] shortcode with the settings parameter to select the library that should be displayed in this location (e.g. [link-library settings='2']
-The main thing to keep in mind when using this method is that any subsequent changes to the library display configuration will need to be done for each library if they are all to keep being displayed the same.
+1. Configure a first set of library settings to display your links as desired
+2. Go to the plugin General Options page and increase the Number of Libraries from the default value of 1, then Save Settings
+3. Go to the Library Settings page
+4. Select the Library that settings will be copied from in the Select Current Library Settings drop-down list at the top of the page
+5. Select a target library in the Copy From: drop-down list on the right-hand side
+6. Press the Copy! button to create a duplicate of the original settings
+7. Select the Categories to be displayed using the selection list in the Common tab in Library Settings
+8. Insert the `[link-library]` shortcode with the settings parameter to select the library that should be displayed in this location (e.g. `[link-library settings='2']`
+9. The main thing to keep in mind when using this method is that any subsequent changes to the library display configuration will need to be done for each library if they are all to keep being displayed the same.
 
-Showing one category at a time
+## Showing one category at a time
 While the category selection section shows how to select one of more categories to display on a page, this section explains how to display a list of link categories, followed by a single category at a time. To use this technique, you must first start by having the [link-library-cats] on a page, along with the [link-library] shortcode on the same page.
 
 With this in place, you need to choose the type technique to be used to switch between categories.
