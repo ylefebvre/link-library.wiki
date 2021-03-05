@@ -58,37 +58,39 @@ In this mode, clicking a category name in the list will refresh the list of link
 ##### Description
 In this mode, clicking a category name will visit a new page, with the page URL containing the numeric ID of the category to be visited. This means that the entire site will get reloaded as a visitor navigates the various categories available. Depending on the switching method, links will look as follows:
 
-Options	Example URL
-HTML GET	http://test.nayanna.biz/links/?cat_id=2
-HTML GET with slugs	http://test.nayanna.biz/links/?cat=podcasts
-HTML GET with category names	http://test.nayanna.biz/links/?catname=Podcasts
+| Options | Example URL|
+| ------------- |:-------------:| -----:|
+| HTML GET | http://test.nayanna.biz/links/?cat_id=2 |
+| HTML GET with slugs | http://test.nayanna.biz/links/?cat=podcasts |
+| HTML GET with category names | http://test.nayanna.biz/links/?catname=Podcasts |
 Note that the difference between the last two is subtle in this example, but could be quite different if slugs are manually modified by the site admin.
 
-HTML GET + Permalink
-Activation
-Under the Library Settings page, select the Common tab
-Check Only show one category at a time checkbox
-Set the Switching Method to HTML GET + Permalink
-Check Enable Permalinks
-Enter the URL of the links page (e.g. ‘links’), in the Permalinks Page field
-Save Settings
-Go to Settings | Permalinks
-Save your Permalinks settings
-Description
+### HTML GET + Permalink
+#### Activation
+1. Under the Library Settings page, select the Common tab
+2. Check Only show one category at a time checkbox
+3. Set the Switching Method to HTML GET + Permalink
+4. Check Enable Permalinks
+5. Enter the URL of the links page (e.g. ‘links’), in the Permalinks Page field
+6. Save Settings
+7. Go to Settings | Permalinks
+8. Save your Permalinks settings
+
+##### Description
 Using Permalinks is the most complex setup that can be put in place to view different categories of links. That being said, it also allows users to have the cleanest links. When using this method, your links will look like:
 
 http://test.nayanna.biz/links/podcasts
 
-Category target address
+### Category target address
 By using the Category target address, located under the Categories tab of the Library Settings page, you can actually separate link categories and links onto two separate pages. The category target address should be the full http:// address of the target page.
 
-Unordered list versus table
-<Coming soon>
+## Unordered list versus table
+Coming soon
 
-Link field selection and ordering
+## Link field selection and ordering
 The way to select what will be displayed is to go to Library Settings section and click on the Advanced tab. There, you will see a table of all of the information that can be displayed about links.
 
-2019-02-04 07_01_17-Link Library - Configurations ‹ Yannick's Corner — WordPress
+
 
 For example, to activate the image, click on the Display checkbox next to Image. To see the description, check the display box next to Link Description.
 
