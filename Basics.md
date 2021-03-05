@@ -64,19 +64,19 @@ In the following example, two links were created and each one was associated wit
 ## Inserting a basic list of links on a page
 Link Library provides a set of shortcodes that users can insert in their posts and pages to display lists of links. Shortcodes are simple blocks of text, enclosed in square brackets.
 
-The main shortcode for Link Library is simply [link-library]. You can either type the shortcode manually right in the content editor, or use the Add Link Library Shortcode dialog that can launched using the button right above the editor.
+The main shortcode for Link Library is simply `[link-library]`. You can either type the shortcode manually right in the content editor, or use the Add Link Library Shortcode dialog that can launched using the button right above the editor.
 
 ![Link Library Shortcode](https://ylefebvre.github.io/wikiimages/linklibraryshortcode.png)
 
 ### Example
-The following link library display was created by saving the page shown above, only containing the [link-library] shortcode. It displays the names of the two categories that were created earlier, along with the links belonging to each category underneath.
+The following link library display was created by saving the page shown above, only containing the `[link-library]` shortcode. It displays the names of the two categories that were created earlier, along with the links belonging to each category underneath.
 
 ![First Link Library Example](https://ylefebvre.github.io/wikiimages/firstlinklibraryexample.png)
 
 The (Edit) links that appear next to each link allow you to directly edit them in the link editor page. These links are only shown when you are logged in as a user who has permissions to modify links.
 
 ## Inserting a list of categories
-Similar to the [link-library], the [link-library-cats] can be inserted in any page or post to display a list of link categories. This shortcode is most often used to display a list of categories at the top of a page above a long list of link categories and their respective links. Category names appearing in the top table are links that will make the page scroll down to the selected categories, for quick navigation.
+Similar to the `[link-library]`, the `[link-library-cats]` can be inserted in any page or post to display a list of link categories. This shortcode is most often used to display a list of categories at the top of a page above a long list of link categories and their respective links. Category names appearing in the top table are links that will make the page scroll down to the selected categories, for quick navigation.
 
 ![Links with Categories](https://ylefebvre.github.io/wikiimages/linkswithcategories.png)
 
@@ -93,7 +93,7 @@ It should be noted that the table for links only has very light styling defined 
 ## Inserting a search box
 Inserting a search box will allow you to provide a way for visitors to search within your library of links. Unfortunately, links are not searchable using the WordPress built-in search engine, hence the need to use this separate search box.
 
-The shortcode to use to include a search box on a page is [link-library-search].
+The shortcode to use to include a search box on a page is `[link-library-search]`.
 
 WARNING: You should be careful to have at least one space of line return between the two shortcodes. If they are immediately next to each other, they will likely not work correctly.
 
