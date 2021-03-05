@@ -62,36 +62,36 @@ In the following example, two links were created and each one was associated wit
 
 ![All Links](http://ylefebvre.github.io/wikiimages/alllinks.png)
 
-Inserting a basic list of links
+## Inserting a basic list of links on a page
 Link Library provides a set of shortcodes that users can insert in their posts and pages to display lists of links. Shortcodes are simple blocks of text, enclosed in square brackets.
 
 The main shortcode for Link Library is simply [link-library]. You can either type the shortcode manually right in the content editor, or use the Add Link Library Shortcode dialog that can launched using the button right above the editor.
 
-LinkLibraryShortcode
+![Link Library Shortcode](https://ylefebvre.github.io/wikiimages/linklibraryshortcode.png)
 
-Example
+### Example
 The following link library display was created by saving the page shown above, only containing the [link-library] shortcode. It displays the names of the two categories that were created earlier, along with the links belonging to each category underneath.
 
-FirstLinkLibraryExample
+![First Link Library Example](https://ylefebvre.github.io/wikiimages/firstlinklibraryexample.png)
 
 The (Edit) links that appear next to each link allow you to directly edit them in the link editor page. These links are only shown when you are logged in as a user who has permissions to modify links.
 
-Inserting a list of categories
+## Inserting a list of categories
 Similar to the [link-library], the [link-library-cats] can be inserted in any page or post to display a list of link categories. This shortcode is most often used to display a list of categories at the top of a page above a long list of link categories and their respective links. Category names appearing in the top table are links that will make the page scroll down to the selected categories, for quick navigation.
 
-LinksWithCategories
+![Links with Categories](https://ylefebvre.github.io/wikiimages/linkswithcategories.png)
 
 Entering the two shortcodes as shown above results in the following display on the page where they are used.
 
 WARNING: You should be careful to have at least one space of line return between the two shortcodes. If they are immediately next to each other, they will likely not work correctly.
 
-LinksWithCatTable
+![Links with Cat Table](https://ylefebvre.github.io/wikiimages/linkswithcattable.png)
 
 It should be noted that the table for links only has very light styling defined by Link Library, so that it will fit well with your page design. In the example above, all tables in the theme used are set to have centered content and show alternating table row colors. In the example below, taken from a site running the TwentyFifteen theme, the table is much simpler.
 
-LinksWithCatTabletwentyFifteen
+![Links with Cat Table Twenty Fifteen](https://ylefebvre.github.io/wikiimages/linkswithcattabletwentyfifteen.png)
 
-Inserting a search box
+## Inserting a search box
 Inserting a search box will allow you to provide a way for visitors to search within your library of links. Unfortunately, links are not searchable using the WordPress built-in search engine, hence the need to use this separate search box.
 
 The shortcode to use to include a search box on a page is [link-library-search].
@@ -100,11 +100,11 @@ WARNING: You should be careful to have at least one space of line return between
 
 After saving the page content with the new shortcode, you will see a search box appear, as shown in the following image.
 
-LinksWithSearchBox
+![Links with Search Box](https://ylefebvre.github.io/wikiimages/linkswithsearchbox.png)
 
 If you type keywords in the box and press the Search button, you will see the results of the search, displayed in the same layout. However, the list of category names will be hidden by default on the results page. Also, link categories that do not contain any links that match the search string will not be displayed either.
 
-SearchResults
+![Search Results](https://ylefebvre.github.io/wikiimages/searchresults.png)
 
-Inserting user-submission form
+## Inserting user-submission form
 <Coming soon>
