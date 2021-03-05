@@ -6,13 +6,14 @@ The `[link-library]` and `[link-library-cats]` shortcodes have a number of param
 
 | Parameter	| Functionality	| Example|
 | ------------- |:-------------:| -----:|
-| categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"] |
+| categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"]
+[link-library-cats categorylistoverride="1,3,7"] |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
 
 	
-[link-library-cats categorylistoverride="1,3,7"]
+
 excludecategoryoverride	Specifies the categories that should not be displayed by the shortcode, in the form of a comma-separated list of category IDs	[link-library excludecategoryoverride="12,14"]
 [link-library-cats excludecategoryoverride="12,14"]
 By using these parameters with the [link-library] and [link-library-cats] shortcode, you only need to define your library settings once for all aspects of presentation of your links, and then only select which categories appear in each place. Then, if any changes are needed, there is only one place where these changes need to be made.
