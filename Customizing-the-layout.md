@@ -29,29 +29,33 @@ To use this approach, you must:
 9. The main thing to keep in mind when using this method is that any subsequent changes to the library display configuration will need to be done for each library if they are all to keep being displayed the same.
 
 ## Showing one category at a time
-While the category selection section shows how to select one of more categories to display on a page, this section explains how to display a list of link categories, followed by a single category at a time. To use this technique, you must first start by having the [link-library-cats] on a page, along with the [link-library] shortcode on the same page.
+While the category selection section shows how to select one of more categories to display on a page, this section explains how to display a list of link categories, followed by a single category at a time. To use this technique, you must first start by having the `[link-library-cats]` on a page, along with the `[link-library]` shortcode on the same page.
 
 With this in place, you need to choose the type technique to be used to switch between categories.
 
-AJAX Category Switching Method
-Activation
-Under the Library Settings page, select the Common tab
-Check Only show one category at a time checkbox
-Select AJAX as Switching Method
-Description
+=== AJAX Category Switching Method
+==== Activation
+1. Under the Library Settings page, select the Common tab
+2. Check Only show one category at a time checkbox
+3. Select AJAX as Switching Method
+
+===== Description
 In this mode, clicking a category name in the list will refresh the list of links using AJAX. This means that only the list of links will refresh on the page, leaving everything else as is.
 
-Pros
-Fast refresh of links
-Does not need to reload entire site. Especially good if there are a lot of components on page (ads, videos, etc…)
-Cons
-Navigating from one category to the next does not update the link in the address bar, making it impossible to send a link to a specific category
-HTML GET, HTML GET with slugs and HTML GET with category names Switching Methods
-Activation
-Under the Library Settings page, select the Common tab
-Check Only show one category at a time checkbox
-Select HTML GET, HTML GET using slugs or HTML GET using category names as Switching Method
-Description
+====== Pros
+- Fast refresh of links
+- Does not need to reload entire site. Especially good if there are a lot of components on page (ads, videos, etc…)
+
+====== Cons
+- Navigating from one category to the next does not update the link in the address bar, making it impossible to send a link to a specific category
+
+=== HTML GET, HTML GET with slugs and HTML GET with category names Switching Methods
+==== Activation
+1. Under the Library Settings page, select the Common tab
+2. Check Only show one category at a time checkbox
+3. Select HTML GET, HTML GET using slugs or HTML GET using category names as Switching Method
+
+===== Description
 In this mode, clicking a category name will visit a new page, with the page URL containing the numeric ID of the category to be visited. This means that the entire site will get reloaded as a visitor navigates the various categories available. Depending on the switching method, links will look as follows:
 
 Options	Example URL
