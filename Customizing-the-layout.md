@@ -120,6 +120,8 @@ A similar configuration is available under the Links tab of Library Settings to 
 
 To override the settings specified inside of the plugin settings page, the `[link-library]` and `[link-library-cats]` commands can be called with options. Here is the syntax to call these options:
 
+| Example	| Description	|
+| ------------- |:-------------:|
 | `[link-library-cats categorylistoverride="28"]` | Overrides the list of categories to be displayed in the category list |
 | `[link-library-cats excludecategoryoverride="28"]` | Overrides the list of categories to be excluded in the category list |	
 | `[link-library categorylistoverride="28"]` | Overrides the list of categories to be displayed in the link list |
