@@ -1,4 +1,5 @@
-Welcome to the link-library wiki!
+Welcome to the Link Library WordPress plugin wiki!
 
 - [Basics](https://github.com/ylefebvre/link-library/wiki/Basics)
-- Advanced Topics
+- [Video Tutorials](https://www.youtube.com/watch?v=7rGo-pwbKMk&list=PLMOnMuzFySmCXtNz2_8FMWgnbeYAyobUM)
+- [Advanced Topics](https://github.com/ylefebvre/link-library/wiki/Customizing-the-layout)
