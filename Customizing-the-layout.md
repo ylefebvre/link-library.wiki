@@ -2,7 +2,7 @@
 If you have created many links under multiple link categories, you might not want to display all of these categories on the same page on your site. Link Library provides a number of options to be able to select the categories to be displayed.
 
 ### Shortcode parameters
-The [link-library] and [link-library-cats] shortcodes have a number of parameters that can be used to tailor the output that they will generate. For category selection, the shortcodes of interest are as follows:
+The `[link-library]` and `[link-library-cats]` shortcodes have a number of parameters that can be used to tailor the output that they will generate. For category selection, the shortcodes of interest are as follows:
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
