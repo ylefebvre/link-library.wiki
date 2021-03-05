@@ -1,4 +1,3 @@
-## Creating link categories
 Welcome to the world of Link Library. At this point, I assume that you have successfully installed and activated the plugin in your WordPress installation.
 
 When activated, Link Library adds a number of elements to the WordPress administration pages:
