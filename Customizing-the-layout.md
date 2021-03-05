@@ -6,8 +6,7 @@ The `[link-library]` and `[link-library-cats]` shortcodes have a number of param
 
 | Parameter	| Functionality	| Example|
 | ------------- |:-------------:| -----:|
-| categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"]
-[link-library-cats categorylistoverride="1,3,7"] |
+| categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"] [link-library-cats categorylistoverride="1,3,7"] |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
