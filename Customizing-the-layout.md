@@ -4,14 +4,14 @@ If you have created many links under multiple link categories, you might not wan
 ### Shortcode parameters
 The `[link-library]` and `[link-library-cats]` shortcodes have a number of parameters that can be used to tailor the output that they will generate. For category selection, the shortcodes of interest are as follows:
 
-| Tables        | Are           | Cool  |
+| Parameter	| Functionality	| Example|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| categorylistoverride	      | Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID | [link-library categorylistoverride="1,3,7"] |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-Parameter	Functionality	Example
-categorylistoverride	Can be used to select the categories to be displayed, in the form of a comma-separated list of category ID	[link-library categorylistoverride="1,3,7"]
+
+	
 [link-library-cats categorylistoverride="1,3,7"]
 excludecategoryoverride	Specifies the categories that should not be displayed by the shortcode, in the form of a comma-separated list of category IDs	[link-library excludecategoryoverride="12,14"]
 [link-library-cats excludecategoryoverride="12,14"]
