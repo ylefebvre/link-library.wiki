@@ -139,7 +139,9 @@ Here is how you could give access to authors to add or edit links:
 3. Next to ‘Select Role and change its capabilities’, select Author
 4. Check the box labeled ‘manage_links’
 5. Click the blue Update button on the right side of the capabilities list
-6. Your authors should now have access to the link manager.
+6. In the Group section, under All > Custom Post Types -> Link Library, select all of the check boxes
+7. Click the blue Update button on the right side of the capabilities list
+8. Your authors should now have access to the link manager.
 
 ## RSS Feed
 To publish an RSS feed of your links, go to the RSS Feed tab of Library Settings and check the box ‘Publish RSS Feed’.
