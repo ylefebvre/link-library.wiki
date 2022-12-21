@@ -137,11 +137,9 @@ Here is how you could give access to authors to add or edit links:
 1. Install and activate the User Role Editor plugin
 2. Under the Users menu, go to the User Role Editor
 3. Next to ‘Select Role and change its capabilities’, select Author
-4. Check the box labeled ‘manage_links’
-5. Click the blue Update button on the right side of the capabilities list
-6. In the Group section, under All > Custom Post Types -> Link Library, select all of the check boxes
+6. In the Group section, under All -> Custom Post Types -> Link Library, select all of the check boxes (or only the ones you want to give permissions for)
 7. Click the blue Update button on the right side of the capabilities list
-8. Your authors should now have access to the link manager.
+8. Your authors should now have access to edit links in Link Library.
 
 ## RSS Feed
 To publish an RSS feed of your links, go to the RSS Feed tab of Library Settings and check the box ‘Publish RSS Feed’.
